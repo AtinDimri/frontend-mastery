@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Store Ast @081</title>
+</head>
+<body>
+    <header>
+        <h1>Store Ast @081</h1>
+    </header>
+
+    <main> 
+        <section id="products"> 
+            <h2>Our Best Sellers</h2> 
+            
+            <article> 
+                <h3>Laptop</h3> 
+                <p><strong>PRICE:</strong> ₹1,34,900</p> 
+                <p>Apple MacBook Air 15" M3 (16GB/512GB): A premium, ultra-thin 15.3-inch laptop with the M3 chip offering 18-hour battery life and efficient, fanless performance for creators and professionals.</p>
+            </article>
+
+            <article>
+                <h3>Keyboard</h3> 
+                <p><strong>PRICE:</strong> ₹625</p>
+                <p>Logitech K120 is a budget-friendly, full-size wired USB keyboard featuring spill-resistant, quiet keys for reliable daily office or home use</p>
+            </article>
+
+            <article>
+                <h3>Headphones</h3>
+                <p><strong>PRICE:</strong> ₹3,490</p>
+                <p>Sony WH-CH520: Lightweight on-ear wireless headphones with 50-hour battery and customizable app sound</p>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p><b>&copy; 7 DAYS RETURN POLICY</b></p>
+    </footer>
+</body>
+</html>

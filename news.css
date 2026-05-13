@@ -1,27 +1,61 @@
 h1,h2 {
     background-color:rgb(0, 0, 0);
     color: rgb(187, 207, 236);
-    font-family: 'Montserrat', sans-serif;
-   
+    font-family: 'Montserrat', sans-serif;   
 }
+/* This targets the container holding your 3 news sections */
+main {
+    display: flex;             /* 1. Turns on the layout engine */
+    flex-direction: row;       /* 2. Forces sections to sit side-by-side */
+    gap: 20px;                 /* 3. Creates space between columns */
+    padding: 20px;
+    align-items: flex-start;   /* 4. Keeps columns from stretching weirdly */
+}
+
+/* This makes sure each column takes up equal space */
+section {
+    flex: 1;                   /* Tells each section to grow equally */
+    background-color: white;
+    border-radius: 10px;
+    padding: 15px;
+}
+
 body{
     background-color: aliceblue;
    
 }
-article {
-    border: 1px solid rgb(0, 0, 0);
-    padding: 20px;
-    font-family: 'Poiret One';
-    font-size: large;
-    color:rgb(0, 0, 0);
-    background-color:rgb(193, 215, 248);
-    margin-bottom: 15px; /* Creates a gap between your news stories */
-    border-radius: 8px;   /* Rounds the corners for a modern "app" look */
-    
-}
+
 nav ul {
             
     justify-content: space-around; /* Spreads the links across the page */
     list-style: none;         /* Removes the bullet points */
     display: flex;          /* Turns on the Layout Engine */
+}
+
+/* This adds a subtle shadow to your articles */
+article {
+    background-color: white;
+    border: 1px solid #ddd;
+    padding: 20px;
+    margin-bottom: 15px;
+    transition: transform 0.3s ease; /* This makes the movement smooth */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    font-family: 'Poiret One';
+    font-size: large;
+}
+
+/* This triggers ONLY when your mouse moves over the article */
+article:hover {
+    transform: translateY(-80px); /* Makes the card "pop" up slightly */
+    border-color: #a1e437;        /* Changes the border color */
+}
+
+@media (max-width: 600px) {
+    main {
+        flex-direction: column; /* Stack columns vertically on phones */
+    }
+    nav ul {
+        flex-direction: column; /* Stack nav links for easy thumb-tapping */
+        text-align: center;
+    }
 }

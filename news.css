@@ -59,3 +59,21 @@ article:hover {
         text-align: center;
     }
 }
+
+button{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color:#ddd;
+    background-color: black;
+}
+
+/* This class only does something when JS "gives" it to the body */
+body.dark-mode {
+    background-color: #1a1a1a;
+    color: white;
+}
+
+body.dark-mode article {
+    background-color: #2d2d2d;
+    color: #eee;
+    border-color: #444;
+}
